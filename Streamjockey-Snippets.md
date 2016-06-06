@@ -1,5 +1,6 @@
 # Mixcloud
 
+```js
 "mixcloud.com": {
     "play": function(){
       document.querySelector('.player-control').click();
@@ -8,7 +9,7 @@
     "pause": function(){
       document.querySelector('.player-control').click();
       return 'pause';
-    }
+    },
     "is_playing": function(){
       return document
             .querySelector('.player-control')
@@ -16,3 +17,4 @@
             .contains('pause-state');
     }
   }
+```
